@@ -11,8 +11,8 @@
     {
       "name": "simple-hack",
       "source": "./",
-      "description": "Hackathons, now for everyone. Organise events and judging on simple-hack.app; participants describe their idea and AI builds their team site. No coding needed.",
-      "version": "0.2.13"
+      "description": "Run hackathons on Simple Hack. Organise events, build a team website and entry before the deadline, or judge projects against the rubric.",
+      "version": "0.3.0"
     }
   ]
 }
